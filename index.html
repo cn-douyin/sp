@@ -223,7 +223,7 @@
             <input type="number" id="diamondInput" placeholder="請輸入數量" step="1000" oninput="calculate()">
             <div class="hint">
                 <span id="minReqText">最低起充：3,000 鑽</span>
-                <span id="rateText">比值：515 TWD / 💎1000</span>
+                <span id="rateText">比值：520 TWD / 💎1000</span>
             </div>
             <div class="hint error-msg" id="errorMsg">低於起充門檻</div>
             <div class="hint error-msg" id="unitErrorMsg">數量需為 1000 的倍數</div>
@@ -246,7 +246,7 @@
     /* ===== 設定變數 ===== */
     let currentMode = 'promo';
 
-    const promoRate = 515 / 1000;
+    const promoRate = 520 / 1000;
     const promoMin = 3000;
 
     const normalRate = 525 / 1000;
@@ -270,7 +270,7 @@
         if (mode === 'promo') {
             buttons[0].classList.add('active');
             minReqText.innerText = `最低起充：${promoMin.toLocaleString()} 鑽`;
-            rateText.innerText = `比值：515 TWD / 💎1000`;
+            rateText.innerText = `比值：520 TWD / 💎1000`;
         } else {
             buttons[1].classList.add('active');
             minReqText.innerText = `最低起充：${normalMin.toLocaleString()} 鑽`;
